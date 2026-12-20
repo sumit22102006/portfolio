@@ -1,16 +1,37 @@
-# React + Vite
+# Sumit Kumar — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio: projects, skills, and how to reach me.
+Built with React, Vite and Tailwind CSS, deployed on Vercel.
 
-Currently, two official plugins are available:
+**Live site:** https://sumitkumar22portfolio.vercel.app
+**GitHub:** https://github.com/sumit22102006
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Featured Projects
 
-## React Compiler
+- **AgriSaar** — smart farming platform turning soil reports into crop and
+  fertilizer guidance. React + Node/Express + Gemini AI.
+  [Live](https://agri-saar-s.vercel.app) · [Code](https://github.com/sumit22102006/AgriSaar-s)
+- **NearFix** — find and book local service providers.
+  React + Node/Express + MongoDB.
+  [Live](https://nearfix-rust.vercel.app) · [Code](https://github.com/sumit22102006/nearfix)
+- **SwadSetu** — tiffin subscription and daily meal customization.
+  [Code](https://github.com/sumit22102006/swadSetu)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+React · JavaScript · Tailwind CSS · Node.js · Express · MongoDB · Git · Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+
+```bash
+git clone 
+cd portfolio
+npm install
+npm run dev
+```
+
+## Contact
+
+- GitHub: https://github.com/sumit22102006
+- LinkedIn: https://www.linkedin.com/in/sumit-kumar-1977023a1
+- Email: sumitkryaduvanshi@gmail.com
